@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="508" viewBox="0 0 1080 508">
+<rect width="1080" height="100%" fill="#111827"/><rect width="1080" height="34" fill="#1f2937"/>
+<text x="14" y="22" font-family="monospace" font-size="14" fill="#e5e7eb">Terminal — Memoria + Muse proof (25 Dec 2026)</text>
+<text x="14" y="58" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve"># Memoria + Muse CLI — terminal proof (25 Dec 2026, codex-cli 0.164.0-alpha.9)</text>
+<text x="14" y="78" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve"># Isolated CODEX_HOME; no API key value printed or stored in config.</text>
+<text x="14" y="98" font-family="monospace" font-size="13.5" fill="#6ee7b7" xml:space="preserve">$ codex --version</text>
+<text x="14" y="118" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">codex-cli 0.164.0-alpha.9</text>
+<text x="14" y="138" font-family="monospace" font-size="13.5" fill="#6ee7b7" xml:space="preserve">$ codex mcp add memoria --url https://www.memoriaagent.site/mcp --bearer-token-env-var MEMORIA_API_KEY</text>
+<text x="14" y="158" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">Added global MCP server &#x27;memoria&#x27;.</text>
+<text x="14" y="178" font-family="monospace" font-size="13.5" fill="#6ee7b7" xml:space="preserve">$ codex mcp list</text>
+<text x="14" y="198" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">Name     Url                                Bearer Token Env Var  Status   Auth        </text>
+<text x="14" y="218" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">memoria  https://www.memoriaagent.site/mcp  MEMORIA_API_KEY       enabled  Bearer token</text>
+<text x="14" y="238" font-family="monospace" font-size="13.5" fill="#6ee7b7" xml:space="preserve">$ codex mcp get memoria</text>
+<text x="14" y="258" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">memoria</text>
+<text x="14" y="278" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  enabled: true</text>
+<text x="14" y="298" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  transport: streamable_http</text>
+<text x="14" y="318" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  url: https://www.memoriaagent.site/mcp</text>
+<text x="14" y="338" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  bearer_token_env_var: MEMORIA_API_KEY</text>
+<text x="14" y="358" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  http_headers: -</text>
+<text x="14" y="378" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  env_http_headers: -</text>
+<text x="14" y="398" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  http_headers_helper: -</text>
+<text x="14" y="418" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">  remove: codex mcp remove memoria</text>
+<text x="14" y="438" font-family="monospace" font-size="13.5" fill="#6ee7b7" xml:space="preserve">$ cat &quot;$CODEX_HOME/config.toml&quot;</text>
+<text x="14" y="458" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">[mcp_servers.memoria]</text>
+<text x="14" y="478" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">url = &quot;https://www.memoriaagent.site/mcp&quot;</text>
+<text x="14" y="498" font-family="monospace" font-size="13.5" fill="#e5e7eb" xml:space="preserve">bearer_token_env_var = &quot;MEMORIA_API_KEY&quot;</text>
+</svg>

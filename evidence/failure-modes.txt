@@ -1,0 +1,24 @@
+# Failure-mode tests (25 Dec 2026)
+## F1: wrong table name mcpServers (JSON-guide copy-paste)
+WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir "/tmp" (codex_home: AbsolutePathBuf("/tmp/f1"))
+No MCP servers configured yet. Try `codex mcp add my-tool -- my-command`.
+exit:0
+## F2: JSON syntax in config.toml
+WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir "/tmp" (codex_home: AbsolutePathBuf("/tmp/f2"))
+Error: failed to load bootstrap configuration
+
+Caused by:
+    0: /tmp/f2/config.toml:1:1: invalid key-value pair, expected key
+    1: TOML parse error at line 1, column 1
+         |
+       1 | {"mcpServers":{"memoria":{"url":"https://www.memoriaagent.site/mcp"}}}
+         | ^
+       invalid key-value pair, expected key
+       
+exit:1
+## F3: bearer env var unset (config ok, auth fails at call time)
+MEMORIA_API_KEY set?
+unset in this shell -> Codex sends no Authorization header; Memoria returns 401. Fix: export MEMORIA_API_KEY=mem_... then restart Codex.
+## F4: duplicate add
+Added global MCP server 'memoria'.
+exit:0

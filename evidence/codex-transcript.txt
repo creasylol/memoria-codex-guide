@@ -1,0 +1,23 @@
+# Memoria + Muse CLI — terminal proof (25 Dec 2026, codex-cli 0.164.0-alpha.9)
+# Isolated CODEX_HOME; no API key value printed or stored in config.
+$ codex --version
+codex-cli 0.164.0-alpha.9
+$ codex mcp add memoria --url https://www.memoriaagent.site/mcp --bearer-token-env-var MEMORIA_API_KEY
+Added global MCP server 'memoria'.
+$ codex mcp list
+Name     Url                                Bearer Token Env Var  Status   Auth        
+memoria  https://www.memoriaagent.site/mcp  MEMORIA_API_KEY       enabled  Bearer token
+$ codex mcp get memoria
+memoria
+  enabled: true
+  transport: streamable_http
+  url: https://www.memoriaagent.site/mcp
+  bearer_token_env_var: MEMORIA_API_KEY
+  http_headers: -
+  env_http_headers: -
+  http_headers_helper: -
+  remove: codex mcp remove memoria
+$ cat "$CODEX_HOME/config.toml"
+[mcp_servers.memoria]
+url = "https://www.memoriaagent.site/mcp"
+bearer_token_env_var = "MEMORIA_API_KEY"
